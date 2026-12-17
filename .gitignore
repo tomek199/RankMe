@@ -1,11 +1,14 @@
-# Ignore Gradle project-specific cache directory
-.gradle
+# Maven build output (any module)
+target/
 
-# Ignore Gradle build output directory
-build
+# macOS Finder metadata
+.DS_Store
 
 # Jetbrains
-.idea
+.idea/
+*.iml
+*.ipr
+*.iws
 
 # GraphQL
 */out

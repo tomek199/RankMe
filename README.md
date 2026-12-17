@@ -23,16 +23,16 @@ Backend services might be divided into two types:
 
 ## Application start
 Requirements:
-- Gradle 7
-- Java 11
-- Angular CLI 12
+- Maven 3.9
+- Java 25 (sources are compiled to Java 17 bytecode)
+- Angular CLI 14
 - Docker, Docker Compose
 
 To start the whole system it needs to run both **backend** and **frontend** parts.
 
 ### Backend
 - Go to *project root* directory
-- Build application using Gradle `gradle clean build`
+- Build application using Maven `mvn clean install`
 - Run `docker-compose up`
 
 Services:
